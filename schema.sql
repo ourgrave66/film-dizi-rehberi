@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS icerik (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    baslik TEXT NOT NULL CHECK (length(trim(baslik)) > 0),
+    aciklama TEXT NOT NULL DEFAULT '',
+    bilgi TEXT NOT NULL DEFAULT '',
+    olusturma TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
