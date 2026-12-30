@@ -20,6 +20,12 @@ ziyaretçiler için hazırlanmıştır.
 ├── TEST_NOTLARI.md         # T1–T9 kabul ölçütleri ve doğrulama sonuçları
 ├── data/
 │   └── site.db             # seed.py tarafından üretilen SQLite veritabanı
+├── screenshots/
+│   ├── 01_anasayfa.png     # Ana Sayfa
+│   ├── 02_arama.png        # Eşleşen arama sonucu
+│   ├── 03_bos_sonuc.png    # Boş arama sonucu
+│   ├── 04_ekle.png         # İçerik ekleme ve başarı mesajı
+│   └── 05_mobil.png        # 390 px mobil görünüm
 ├── templates/
 │   ├── base.html           # Ortak menü ve sayfa iskeleti
 │   ├── index.html          # Ana Sayfa
@@ -38,6 +44,14 @@ ziyaretçiler için hazırlanmıştır.
 veritabanının ve başlangıç kayıtlarının hazır olduğundan emin olunur. Örnek
 kayıtlar yalnızca tablo boşsa eklenir. Oluşturulan veritabanı `.gitignore`
 tarafından Git dışında tutulur.
+
+## Ekran görüntüleri
+
+- [Ana Sayfa](screenshots/01_anasayfa.png)
+- [Normal arama](screenshots/02_arama.png)
+- [Boş sonuç](screenshots/03_bos_sonuc.png)
+- [Ekle formu ve başarı mesajı](screenshots/04_ekle.png)
+- [390 px mobil görünüm](screenshots/05_mobil.png)
 
 ## Veritabanı şeması
 
