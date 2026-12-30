@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Ana Sayfa | CineRehber{% endblock %}
+{% block content %}
+  <section class="hero">
+    <p class="eyebrow">Kişisel film ve dizi rehberiniz</p>
+    <h1>CineRehber</h1>
+    <p class="hero-copy">
+      İzleme listenizi zenginleştirmek ve yeni hikâyeler keşfetmek isteyen
+      film ve dizi tutkunları için hazırlandı.
+    </p>
+    <div class="hero-actions">
+      <a class="button" href="{{ url_for('icerikler_sayfasi') }}">İçerikleri keşfet</a>
+      <p class="content-total"><strong>{{ toplam_icerik }}</strong> içerik rehberde</p>
+    </div>
+  </section>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}İçerikler | CineRehber{% endblock %}
+{% block content %}
+  <section class="page-heading">
+    <p class="eyebrow">Keşfet ve ara</p>
+    <h1>İçerikler</h1>
+    <p>Film ve dizileri başlıklarına göre filtreleyin.</p>
+  </section>
+
+  <section class="content-tools" aria-label="İçerik arama araçları">
+    <div class="search-field">
+      <label for="icerik-arama">Başlığa göre ara</label>
+      <input id="icerik-arama" name="arama" type="search" placeholder="Bir başlık yazın..." autocomplete="off">
+    </div>
+    <button class="button button-secondary" id="arama-temizle" type="button">Temizle</button>
+  </section>
+
+  <p class="result-count" id="sonuc-sayaci" role="status" aria-live="polite">İçerikler yükleniyor...</p>
+  <p class="message message-error" id="icerik-hatasi" role="alert" hidden></p>
+  <p class="empty-message" id="bos-sonuc" hidden>Aramanızla eşleşen içerik bulunamadı.</p>
+  <section class="content-grid" id="icerik-listesi" aria-label="Film ve diziler" aria-live="polite"></section>
+{% endblock %}

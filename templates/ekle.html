@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}İçerik Ekle | CineRehber{% endblock %}
+{% block content %}
+  <section class="page-heading">
+    <p class="eyebrow">Rehberi büyüt</p>
+    <h1>İçerik Ekle</h1>
+    <p>Önerdiğiniz film veya diziyi CineRehber'e ekleyin.</p>
+  </section>
+
+  <form class="content-form" id="icerik-form" novalidate>
+    <div class="form-field">
+      <label for="baslik">Başlık <span aria-hidden="true">*</span></label>
+      <input id="baslik" name="baslik" type="text" maxlength="200" required>
+    </div>
+    <div class="form-field">
+      <label for="aciklama">Açıklama</label>
+      <textarea id="aciklama" name="aciklama" rows="5"></textarea>
+    </div>
+    <div class="form-field">
+      <label for="bilgi">Tür/format bilgisi</label>
+      <input id="bilgi" name="bilgi" type="text" placeholder="Örn. Film · Bilim Kurgu">
+    </div>
+    <button class="button" type="submit">İçeriği ekle</button>
+    <p class="message" id="form-mesaji" role="status" aria-live="polite" hidden></p>
+  </form>
+{% endblock %}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}CineRehber{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script src="{{ url_for('static', filename='script.js') }}" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ url_for('ana_sayfa') }}">CineRehber</a>
+    <nav class="site-nav" aria-label="Ana menü">
+      <a href="{{ url_for('ana_sayfa') }}" {% if request.endpoint == 'ana_sayfa' %}aria-current="page"{% endif %}>Ana Sayfa</a>
+      <a href="{{ url_for('icerikler_sayfasi') }}" {% if request.endpoint == 'icerikler_sayfasi' %}aria-current="page"{% endif %}>İçerikler</a>
+      <a href="{{ url_for('ekle_sayfasi') }}" {% if request.endpoint == 'ekle_sayfasi' %}aria-current="page"{% endif %}>Ekle</a>
+      <a href="{{ url_for('hakkinda_sayfasi') }}" {% if request.endpoint == 'hakkinda_sayfasi' %}aria-current="page"{% endif %}>Hakkında</a>
+    </nav>
+  </header>
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+  <footer class="site-footer">
+    <p>CineRehber · Film ve dizi keşif rehberiniz</p>
+  </footer>
+</body>
+</html>
